@@ -15,13 +15,18 @@ Then install the following ROS packages :
 
 all summit xl : `sudo apt-get install ros-kinetic-summit-xl-*`
 
-all robotnik : `sudo apt-get install ros-kinetic-robotnik-*`
+all robotnik : `sudo apt-get install ros-kinetic-robotnik-*` (the previous command should have install these but better be sure)
 
-all gazebo : `sudo apt-get install ros-kinetic-gazebo-*`
+all gazebo : `sudo apt-get install ros-kinetic-gazebo-*` (same thing here)
+
+`sudo apt-get install gazebo7` 
 
 Twist-mux : `sudo apt-get install ros-kinetic-twist-mux`
 
 ps3joy : `sudo apt-get install ros-kinetic-ps3joy`
+
+joy : `sudo apt-get install ros-kinetic-joy*`
+
 
 Then download or git clone [the ROS_control GitHub repository](https://github.com/ros-controls/ros_control) don't forget to take the branch corresponding to your ROS distribution for kinetic if git clone add `-b kinetic-devel` to your command.
 
