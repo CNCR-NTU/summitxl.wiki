@@ -46,10 +46,32 @@ Then : `cd ~/catkin_ws/`
 
 and : `catkin_make`
 
+### Trying multiples times until it launch properly
 
+I advise to restart your computer before this step. It will most likely help the simulation to launch properly.
 
+Open two terminal windows. In one launch `roscore`, in the other try to launch the simulation `roslaunch summit_xl_sim_bringup summit_xl_complete.launch`.
+The first times it won't launch completely so wait until it the terminal don't display any new message (or only SummitXLControllerClass::starting message continuously) and CTRL+C after.
 
+It'll take some time for the terminal to close the simulation after you CTRL+C.
+Retry right after the same command to launch the simulation, this times it should launch properly.
+There remains some error messages but if you see the robot everything should work.
 
+Tap F11 two times in the simulator window to exit full screen mode.
+
+Open a new terminal : 
+`. ~/catkin_ws/devel/setup.bash`
+
+`rostopic pub /cmd_vel geometry_msgs/Twist "linear:
+  x: 2.0
+  y: 0.0
+  z: 0.0
+angular:
+  x: 0.0
+  y: 0.0
+  z: 1.5"
+`
+If the robot spin it's that everything is working.
 
 
 
