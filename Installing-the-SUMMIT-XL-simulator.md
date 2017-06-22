@@ -13,20 +13,33 @@ Start by installing the Desktop-Full version of ROS kinetic. Follow all the step
 
 Then install the following ROS packages : 
 
-all summit xl : `sudo apt-get ros-kinetic-summit-xl-*`
+all summit xl : `sudo apt-get install ros-kinetic-summit-xl-*`
 
-all robotnik : `sudo apt-get ros-kinetic-robotnik-*`
+all robotnik : `sudo apt-get install ros-kinetic-robotnik-*`
 
-all gazebo : `sudo apt-get ros-kinetic-gazebo-*`
+all gazebo : `sudo apt-get install ros-kinetic-gazebo-*`
 
-Twist-mux : `sudo apt-get ros-kinetic-twist-mux`
+Twist-mux : `sudo apt-get install ros-kinetic-twist-mux`
 
-ps3joy : `sudo apt-get ros-kinetic-ps3joy`
+ps3joy : `sudo apt-get install ros-kinetic-ps3joy`
 
-Then download or git clone [the ROS_control GitHub repository](https://github.com/ros-controls/ros_control) Prendre .
-Copy the repository of this package named **controller_manager** to your **/opt/ros/kinetic/share/** folder, this is where your ros dependencies are.
+Then download or git clone [the ROS_control GitHub repository](https://github.com/ros-controls/ros_control) don't forget to take the branch corresponding to your ROS distribution for kinetic if git clone add `-b kinetic-devel` to your command.
+
+Copy the repository of this package named **controller_manager** to your **/opt/ros/kinetic/share/** folder, this is where your ros dependencies are : 
 
 `sudo cp -R [path to ROS_control]/controller_manager /opt/ros/kinetic/share/`
+
+Create your catkin workspace by following [these instructions](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
+
+git clone the right branch of [SUMMIT XL simulation package](https://github.com/RobotnikAutomation/summit_xl_sim/) to your catkin_ws/src folder (create this folder if needed)
+
+Initiate this package : 
+
+sourcing the right setup.bash `. ~/catkin_ws/devel/setup.bash`
+
+Then : `cd ~/catkin_ws/`
+
+and : `catkin_make`
 
 
 
