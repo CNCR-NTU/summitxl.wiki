@@ -1,7 +1,7 @@
 # Installing the SUMMIT XL simulator
 
 ## Introduction
-I choosed to install ROS kinetic on my computer with Linux 16.04 however the robot SUMMIT XL is working with ROS indigo which is only supported by Linux 14.04 and 13.10.
+I chose to install ROS kinetic on my computer with Linux 16.04, however, the robot SUMMIT XL is working with ROS indigo which is only supported by Linux 14.04 and 13.10.
 
 You'll be able to communicate with the robot even if you don't have the same ROS distribution, at least between ROS kinetic and indigo it worked for me and the previous student Clemens Hutter who worked with this robot.
 
@@ -40,24 +40,24 @@ git clone the right branch of [SUMMIT XL simulation package](https://github.com/
 
 Initiate this package : 
 
-sourcing the right setup.bash `. ~/catkin_ws/devel/setup.bash`
+Sourcing the right setup.bash `. ~/catkin_ws/devel/setup.bash`
 
 Then : `cd ~/catkin_ws/`
 
 and : `catkin_make`
 
-### Trying multiples times until it launch properly
+### Trying multiple times until it launches properly
 
 I advise to restart your computer before this step. It will most likely help the simulation to launch properly.
 
 Open two terminal windows. In one launch `roscore`, in the other try to launch the simulation `roslaunch summit_xl_sim_bringup summit_xl_complete.launch`.
-The first times it won't launch completely so wait until it the terminal don't display any new message (or only SummitXLControllerClass::starting message continuously) and CTRL+C after.
+The first times it won't launch completely so wait until it the terminal doesn't display any new message (or only SummitXLControllerClass::starting message continuously) and CTRL+C after.
 
 It'll take some time for the terminal to close the simulation after you CTRL+C.
-Retry right after the same command to launch the simulation, this times it should launch properly.
+Retry right after the same command to launch the simulation, these times it should launch properly.
 There remains some error messages but if you see the robot everything should work.
 
-Tap F11 two times in the simulator window to exit full screen mode.
+Tap F11 twice in the simulator window to exit the full-screen mode.
 
 Open a new terminal : 
 `. ~/catkin_ws/devel/setup.bash`
