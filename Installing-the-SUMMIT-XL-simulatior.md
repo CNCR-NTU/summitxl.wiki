@@ -1,4 +1,4 @@
-# Installing the SUMMIT XL simulator
+# Installation instructions for the SUMMIT XL simulation
 
 ## Introduction
 
