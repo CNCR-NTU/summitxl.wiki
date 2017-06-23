@@ -1,6 +1,6 @@
 # Instruction for connecting to the SUMMIT XL 
 ### Introduction
-This tutorial consider that **you already installed ROS** and the **dependencies needed** to work with the SUMMIT XL
+This tutorial considers that **you already installed ROS** and the **dependencies needed** to work with the SUMMIT XL
 (ros-kinetic-summit-xl* and ros-kinetic-robotnik* you can install these packages via apt-get)
 
 ### Turning the robot ON
@@ -23,9 +23,9 @@ ssh the robot: `ssh summit@summit`
 
 modify the /etc/hosts file while ssh the robot : `sudo nano /etc/hosts`
 
-add your ip and your hostname to this file.
+Add your IP and your hostname to this file.
 
-You can find your ip by using `addr show ip` and your hostname with `hostname`
+You can find your IP by using `addr show ip` and your hostname with `hostname`
 ### Trying communication between robot and your computer
 Open a new terminal.
 
