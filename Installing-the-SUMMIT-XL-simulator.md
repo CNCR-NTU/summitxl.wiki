@@ -37,12 +37,19 @@ Then download or git clone [the ROS_control GitHub repository](https://github.co
 Copy the repository of this package named **controller_manager** to your **/opt/ros/kinetic/share/** folder, this is where your ros dependencies are : 
 
 `sudo cp -R [path to ROS_control]/controller_manager /opt/ros/kinetic/share/`
+ 
+**Or** you can also install a sudo for graphical interface :
+`sudo apt-get install gksu`
 
+Open a window on the **/opt/ros/kinetic/share** folder on  using gksudo `gksudo nautilus /opt/ros/kinetic/share`
+
+Then you just have to slide the controller_manager repository in the window you opened by using gksudo.
+ 
 ### Creating the catkin workspace and getting the simulation package
 
 Create your catkin workspace by following [these instructions](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 
-git clone the right branch of [SUMMIT XL simulation package](https://github.com/RobotnikAutomation/summit_xl_sim/) to your catkin_ws/src folder (create this folder if needed)
+git clone the correct branch of [SUMMIT XL simulation package](https://github.com/RobotnikAutomation/summit_xl_sim/) to your catkin_ws/src folder (create this folder if needed)
 
 Initiate this package : 
 
