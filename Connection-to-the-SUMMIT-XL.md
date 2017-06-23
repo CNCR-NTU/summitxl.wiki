@@ -47,5 +47,6 @@ Then add to the /etc/hosts file the new line **without removing the one we previ
 192.168.0.200   summit-[the big number]
 
 Try again to **rostopic echo** a topic, the problem should be solved.
+You should be able to use `rviz rviz` to display what the camera is capturing.
 
 
