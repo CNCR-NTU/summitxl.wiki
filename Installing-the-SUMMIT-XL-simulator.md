@@ -2,9 +2,9 @@
 
 ## Introduction
 
-I chose to install ROS kinetic on my computer with Linux 16.04, however, the robot SUMMIT XL is working with ROS indigo which is only supported by Linux 14.04 and 13.10.
+I chose to install ROS kinetic on my computer with Linux 16.04, however, the robot SUMMIT XL is working with ROS indigo which **is only supported** by Linux 14.04 and 13.10.
 
-You'll be able to communicate with the robot even if you don't have the same ROS distribution, at least between ROS kinetic and indigo it worked for me and the previous student Clemens Hutter who worked with this robot.
+You'll be able to communicate with the robot even if you don't have the same ROS distribution, at least between ROS kinetic and indigo it was working for me and the previous student Clemens Hutter who worked with this robot.
 
 The following instructions will be for the kinetic distribution but you can adapt it to ROS indigo if you want to.
 
@@ -86,5 +86,7 @@ angular:
 `
 If the robot spin it's that everything is working.
 
+You can do a `rostopic list` to list all the topics of the robot.
+You can also do a `rostopic echo /[name of the topic] | head` to see the header of the topic.
 
 
