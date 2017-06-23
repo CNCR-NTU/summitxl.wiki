@@ -32,7 +32,7 @@ joy : `sudo apt-get install ros-kinetic-joy*`
 
 ### Installing a last package by yourself
 
-Then download or git clone [the ROS_control GitHub repository](https://github.com/ros-controls/ros_control) don't forget to take the branch corresponding to your ROS distribution for kinetic if git clone add `-b kinetic-devel` to your command.
+Then download or git clone [the ROS_control GitHub repository](https://github.com/ros-controls/ros_control) don't forget to take the branch corresponding to your ROS distribution for kinetic, if you're git cloning add `-b kinetic-devel` to your command.
 
 Copy the repository of this package named **controller_manager** to your **/opt/ros/kinetic/share/** folder, this is where your ros dependencies are : 
 
