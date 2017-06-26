@@ -2,11 +2,11 @@
 
 Follow the tutorial : <http://wiki.ros.org/catkin/Tutorials/CreatingPackage>
 
-# Organizing files
+# Organising files
 
 Create a launch, a [msg](http://wiki.ros.org/msg) and a script folder in your package repository.
 
-In your CMakeLists.txt file on line 52 to 56 : 
+In your CMakeLists.txt file on lines 52 to 56 : 
 
 
 
@@ -31,7 +31,7 @@ A basic structure for launch files is :
 
 `</launch>`
 
-The end of your .py file should look like this (the identation is wrong take care of it): 
+The end of your .py file should look like this (the indentation is wrong take care of it): 
 
 `if __name__ == '__main__':`
 
@@ -55,7 +55,7 @@ The end of your .py file should look like this (the identation is wrong take car
 
 In another terminal than the one where you launch roscore : 
 
-sourcing the right setup file : `. ~/catkin_ws/devel/setup.bash`
+Sourcing the right setup file : `. ~/catkin_ws/devel/setup.bash`
 launching the node : `roslaunch [name of the package] [name of the launch file].launch`
 
 
