@@ -51,7 +51,7 @@ The end of your .py file should look like this (the identation is wrong take car
 
 `from [name of the package].msg import [name of the .msg file (without .msg at the end)] as Exemple_Msg`
 
-### Launching the package
+# Launching the package
 
 In another terminal than the one where you launch roscore : 
 
