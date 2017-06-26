@@ -1,4 +1,4 @@
-Welcome to the SUMMIT XL NTU wiki !
+Welcome to the SUMMIT XL CNCR wiki !
 
 In this wiki I'll explain the steps to install all the requirements for the simulation of this robot using gazebo and to connect and launch the ROS package of this GitHub repository.
 
